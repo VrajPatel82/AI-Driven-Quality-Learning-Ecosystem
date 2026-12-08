@@ -1,4 +1,4 @@
-# 🎓 GlobalFlow AI – AI-Driven Quality Learning Ecosystem
+#  AI-Driven Quality Learning Ecosystem
 
 **Breaking Language Barriers. Empowering Educators. Transforming Learning.**
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 📖 About the Project
+## About the Project
 
 **GlobalFlow AI** is an AI-powered educational platform designed to make education more accessible, personalized, and efficient for students, professors, and academic institutions.
 
@@ -24,7 +24,7 @@ The platform also supports a multi-university administrative hierarchy with cent
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Reduce language barriers through multilingual lecture transcription and audio translation.
 - Provide personalized AI-powered learning assistance to students.
@@ -35,9 +35,9 @@ The platform also supports a multi-university administrative hierarchy with cent
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-### 🌐 Multilingual Lecture Audio Translation
+### Multilingual Lecture Audio Translation
 
 - Converts recorded lectures into text using Whisper-large-v3 through the Groq API.
 - Translates lecture transcripts into different supported languages.
@@ -45,7 +45,7 @@ The platform also supports a multi-university administrative hierarchy with cent
 - Supports English, Hindi, and Gujarati.
 - Allows students to learn in their preferred language without requiring professors to record the same lecture multiple times.
 
-### 🎥 In-Browser Lecture Recording
+### In-Browser Lecture Recording
 
 Professors can record lectures directly within the web application without using external recording software.
 
@@ -57,7 +57,7 @@ The platform provides three recording modes:
 
 Professors can also upload previously recorded audio and video files for AI processing.
 
-### 📝 AI-Based Lecture Transcription
+### AI-Based Lecture Transcription
 
 - Automatically converts lecture audio into text.
 - Generates timestamped transcript segments.
@@ -65,7 +65,7 @@ Professors can also upload previously recorded audio and video files for AI proc
 - Supports multilingual transcript translation.
 - Provides downloadable transcript resources for revision.
 
-### 🤖 AI-Based Assignment Evaluation
+### AI-Based Assignment Evaluation
 
 - Professors create assignments by uploading question PDFs.
 - Students submit their completed assignments in PDF format.
@@ -74,7 +74,7 @@ Professors can also upload previously recorded audio and video files for AI proc
 - Identifies unanswered questions and calculates total marks.
 - Reduces repetitive evaluation work while supporting professor review.
 
-### 📚 Personalized AI Study Assistant
+### Personalized AI Study Assistant
 
 - Provides AI-powered academic assistance to students.
 - Helps students understand difficult concepts through simple explanations and examples.
@@ -82,14 +82,14 @@ Professors can also upload previously recorded audio and video files for AI proc
 - Allows students to continue conversations and ask follow-up questions.
 - Encourages independent and self-paced learning.
 
-### 💬 Lecture-Specific AI Assistant
+### Lecture-Specific AI Assistant
 
 - Provides AI assistance directly within the lecture page.
 - Uses the lecture transcript as context when answering questions.
 - Helps students understand specific topics covered by their professors.
 - Allows students to resolve doubts without switching to external applications.
 
-### 🧠 AI-Powered Quiz Generation
+### AI-Powered Quiz Generation
 
 - Generates multiple-choice questions directly from lecture transcripts.
 - Provides answer options and correct answers.
@@ -97,14 +97,14 @@ Professors can also upload previously recorded audio and video files for AI proc
 - Automatically evaluates submitted quiz answers.
 - Helps professors assess students' understanding of lecture content.
 
-### 🛡️ Quiz Proctoring
+### Quiz Proctoring
 
 - Monitors browser tab switching during assessments.
 - Detects full-screen exits.
 - Records potential assessment violations.
 - Provides proctoring information for professor review.
 
-### ☁️ Subscription-Based Storage Allocation
+### Subscription-Based Storage Allocation
 
 - Uses Backblaze B2 for cloud-based object storage.
 - Allows the Super Admin to allocate storage to individual universities.
@@ -113,7 +113,7 @@ Professors can also upload previously recorded audio and video files for AI proc
 - Supports a potential subscription-based business model.
 - Helps manage cloud storage resources and operational costs.
 
-### 📊 System Analytics and Performance Monitoring
+### System Analytics and Performance Monitoring
 
 - Monitors system operations and their execution times.
 - Tracks successful and failed operations.
@@ -123,7 +123,7 @@ Professors can also upload previously recorded audio and video files for AI proc
 
 ---
 
-## 👥 User Roles and Academic Hierarchy
+## User Roles and Academic Hierarchy
 
 GlobalFlow AI follows a hierarchical Role-Based Access Control (RBAC) structure to manage multiple universities, institutions, and departments within a single platform.
 
@@ -141,7 +141,7 @@ GlobalFlow AI follows a hierarchical Role-Based Access Control (RBAC) structure 
 
     Students access academic resources through their enrolled courses.
 
-### 👑 Super Admin
+### Super Admin
 
 - Create, update, and delete universities.
 - Create and manage University Admin accounts.
@@ -150,7 +150,7 @@ GlobalFlow AI follows a hierarchical Role-Based Access Control (RBAC) structure 
 - Monitor system performance and failed operations.
 - Manage overall platform activities.
 
-### 🏛️ University Admin
+### University Admin
 
 - Create and manage institutions.
 - Create and manage Institution Admin accounts.
@@ -158,21 +158,21 @@ GlobalFlow AI follows a hierarchical Role-Based Access Control (RBAC) structure 
 - Manage and monitor institutional storage allocation.
 - View university-level analytics.
 
-### 🏫 Institution Admin
+### Institution Admin
 
 - Create and manage departments.
 - Create and manage Department Admin accounts.
 - Monitor departmental academic performance.
 - Manage institutional resources and storage usage.
 
-### 🏢 Department Admin
+### Department Admin
 
 - Create and manage Academic Admin accounts.
 - Create and manage Professor accounts.
 - Manage department-level academic activities.
 - Monitor departmental performance.
 
-### 📋 Academic Admin
+### Academic Admin
 
 The Academic Admin plays an important role in managing the academic structure of an institution.
 
@@ -182,7 +182,7 @@ The Academic Admin plays an important role in managing the academic structure of
 - Organize student and course associations.
 - Maintain the academic structure required for teaching and learning activities.
 
-### 👨‍🏫 Professor
+### Professor
 
 - Access assigned courses through a dedicated dashboard.
 - Upload audio and video lectures.
@@ -195,7 +195,7 @@ The Academic Admin plays an important role in managing the academic structure of
 - View individual student history and academic activities.
 - Monitor course-level student performance.
 
-### 👨‍🎓 Student
+### Student
 
 - Access enrolled courses and available lectures.
 - Watch or listen to recorded lectures.
@@ -210,7 +210,7 @@ The Academic Admin plays an important role in managing the academic structure of
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 
@@ -254,7 +254,7 @@ The Academic Admin plays an important role in managing the academic structure of
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 GlobalFlow AI follows a client-server architecture that separates the user interface, backend services, database, AI processing, and cloud storage.
 
@@ -293,7 +293,7 @@ The frontend communicates with the backend through REST APIs. The backend handle
 
 ---
 
-## ⚙️ Core System Workflows
+## Core System Workflows
 
 ### Multilingual Lecture Processing
 
@@ -347,7 +347,7 @@ The frontend communicates with the backend through REST APIs. The backend handle
 
 ---
 
-## 🔐 Security and Access Control
+##  Security and Access Control
 
 The platform implements security mechanisms to protect academic information and restrict unauthorized access.
 
@@ -360,36 +360,6 @@ The platform implements security mechanisms to protect academic information and 
 - Controlled access to cloud-stored resources.
 - System activity and audit monitoring.
 
----
-
-## 📈 Functional Requirements
-
-| Requirement | Description |
-|---|---|
-| User Management | Manage authentication and role-based permissions. |
-| Academic Management | Manage universities, institutions, departments, courses, and academic structures. |
-| Lecture Management | Record, upload, process, and manage lectures. |
-| Multilingual Learning | Generate translated transcripts and lecture audio. |
-| AI Learning Assistance | Provide lecture-specific and personalized academic assistance. |
-| Assessment Management | Manage quizzes, assignments, and automated evaluations. |
-| Attendance and Gradebook | Maintain attendance records and academic marks. |
-| Storage Management | Allocate and monitor cloud storage resources. |
-| System Analytics | Monitor system operations and performance. |
-
-## 📋 Non-Functional Requirements
-
-| Requirement | Description |
-|---|---|
-| Performance | Efficient AI processing and responsive system operations. |
-| Scalability | Support increasing users, institutions, and academic resources. |
-| Security | Protect sensitive information through authentication and access control. |
-| Reliability | Provide consistent system operation and identify processing failures. |
-| Usability | Provide a simple, responsive, and user-friendly interface. |
-| Maintainability | Support future improvements through modular application design. |
-
----
-
-## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -435,7 +405,7 @@ Use the development scripts defined in the respective frontend and backend `pack
 
 ---
 
-## 🧪 Testing
+## Testing
 
 The application has been tested across different functional modules, including:
 
@@ -451,7 +421,7 @@ The application has been tested across different functional modules, including:
 
 ---
 
-## ⚠️ Current Limitations
+## Current Limitations
 
 - Multilingual support currently focuses on English, Hindi, and Gujarati.
 - AI-powered features depend on external API availability.
@@ -462,7 +432,7 @@ The application has been tested across different functional modules, including:
 
 ---
 
-## 🔮 Future Scope
+## Future Scope
 
 - Real-time multilingual lecture transcription and translation.
 - Support for additional regional and international languages.
@@ -476,7 +446,7 @@ The application has been tested across different functional modules, including:
 
 ---
 
-## 📚 References
+## References
 
 - [Backblaze B2 Cloud Storage Documentation](https://www.backblaze.com/docs/cloud-storage-s3-compatible-api)
 - [Moodle Learning Platform](https://moodle.org/)
@@ -494,25 +464,14 @@ The application has been tested across different functional modules, including:
 
 ---
 
-## 👨‍💻 Project Team
+##  Project Team
 
-Developed as an academic engineering project under the guidance of **Prof. Hiten Sadani**.
+Developed as an academic engineering project 
 
-**GitHub Repository:** [AI-Driven Quality Learning Ecosystem](https://github.com/VrajPatel82/AI-Driven-Quality-Learning-Ecosystem)
 
----
+## Conclusion
 
-## 🙏 Acknowledgements
-
-We would like to express our sincere gratitude to our project guide, faculty members, and everyone who supported us throughout the development of this project.
-
-We also acknowledge the open-source technologies, AI services, and cloud platforms that made the development of GlobalFlow AI possible.
-
----
-
-## 🌟 Conclusion
-
-GlobalFlow AI brings together Artificial Intelligence, multilingual education, automated assessment, and academic administration within a unified educational platform.
+This Project brings together Artificial Intelligence, multilingual education, automated assessment, and academic administration within a unified educational platform.
 
 The project aims to make education more accessible to students, reduce repetitive work for educators, and provide institutions with an organized and scalable academic management solution.
 
@@ -520,6 +479,6 @@ Rather than replacing traditional teaching methods, GlobalFlow AI uses technolog
 
 ---
 
-**GlobalFlow AI — Learn Beyond Language Barriers.**
+**Learn Beyond Language Barriers.**
 
 ⭐ If you find this project interesting, consider giving the repository a star!
